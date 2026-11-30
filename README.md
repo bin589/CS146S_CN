@@ -103,7 +103,7 @@
 **Sessions**
 
 - **Tue 10/20:** Agent readiness in your repos (structure, docs, and checks that make repos agent-friendly) — [Slides](./Resource/Fall2026/week5/1020-agent-readiness%20en.pptx) · [Notes](./Resource/Fall2026/week5/1020-agent-readiness%20en.md)
-- **Thu 10/22:** [Guest: Eno Reyes (CTO @ Factory)](./Resource/Fall2026/week5/1022-eno-reyes%20en.md) — [Profile](https://www.linkedin.com/in/enoreyes)
+- **Thu 10/22:** [Guest: Eno Reyes (CTO @ Factory)](./Resource/Fall2026/week5/1022-eno-reyes%20en.md) — [Slides (PDF)](./Resource/Fall2026/week5/1022-eno-reyes%20en.pdf) · [Notes](./Resource/Fall2026/week5/1022-eno-reyes-slides%20en.md) · [Profile](https://www.linkedin.com/in/enoreyes)
 
 ### Week 6: Agentic Code Review
 
@@ -134,8 +134,10 @@
 
 **Sessions**
 
-- **Tue 11/3:** No Class (Democracy Day!)
-- **Thu 11/5:** [Guest: Isaac Evans (CEO @ Semgrep)](https://www.linkedin.com/in/isaacevans)
+- **Tue 11/3:** No class - University holiday
+- **Thu 11/5:** [Guest: Isaac Evans (CEO @ Semgrep)](./Resource/Fall2026/week7/1105-isaac-evans%20en.md) — [LinkedIn](https://www.linkedin.com/in/isaacevans)
+
+The syllabus title “CEO @ Semgrep” is not visible on the public LinkedIn page (the job title is redacted). There is no slides link for 11/5.
 
 ### Week 8: Background Agents
 
@@ -145,36 +147,57 @@
 - Managing fleets of parallel agents
 - Issue-to-PR pipelines and triggers (Slack, Linear, GitHub)
 
+**Reading**
+
+- [Spotify: From Migration Scripts to Agent Fleets](./Resource/Fall2026/week8/参考资料/Spotify%20Honk%20Part%201%20en.md) · [Original](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1)
+- [Stripe: From Slack Message to Review-Ready PR](./Resource/Fall2026/week8/参考资料/Stripe%20Minions%20en.md) · [Original](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)
+- [Ramp: Giving Agents the Tools to Prove Their Work](./Resource/Fall2026/week8/参考资料/Ramp%20Inspect%20en.md) · [Original](https://builders.ramp.com/post/why-we-built-our-background-agent)
+- [LangChain: Inside an Open-Source Software Factory](./Resource/Fall2026/week8/PPT引用外链/LangChain%20open-swe%20Robin%20en.md) · [Original](https://github.com/langchain-ai/open-swe)
+
 **Sessions**
 
-- **Tue 11/10:** Background agents: launching tasks asynchronously
-- **Thu 11/12:** [Guest: Rajesh Bhatia (Senior Director @ Cloudflare)](https://www.linkedin.com/in/rajeshbh)
+- **Tue 11/10:** Background agents: launching tasks asynchronously — [Slides](./Resource/Fall2026/week8/1110-background-agents%20en.pptx) · [Notes](./Resource/Fall2026/week8/1110-background-agents%20en.md)
+- **Thu 11/12:** [Guest: Rajesh Bhatia (Senior Director @ Cloudflare)](./Resource/Fall2026/week8/1112-rajesh-bhatia%20en.md) — [Slides](./Resource/Fall2026/week8/1112-off-the-laptop%20en.md) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
 
-### Week 9: Building an AI-Native Team
+The Ramp syllabus URL now points at builders.ramp.com. The article body matches the week 5 archive of the engineering.ramp.com post, so it is cross-linked rather than copied again. The open-swe README now titles the project Robin.
+
+### Week 9: The Software Factory
+
+**Topics**
+
+- The software factory as an operating model
+- Self-running, self-improving software systems
+- Running and securing agents post-deployment
+
+**Reading**
+
+- [From Issue to Pull Request: A Warp Factory Example](./Resource/Fall2026/week9/参考资料/Warp%20issue%20to%20PR%20example%20en.md) · [Original](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/02-sdlc-issue-to-pr)
+- [The Software Factory](./Resource/Fall2026/week9/参考资料/The%20Software%20Factory%20en.md) · [Original](https://software-factory.dev)
+- [OpenInspect](./Resource/Fall2026/week9/参考资料/OpenInspect%20en.md) · [Original](https://openinspect.dev)
+- [WarpBench: Evaluating Coding Agents](./Resource/Fall2026/week9/参考资料/WarpBench%20en.md) · [Original](https://warp.dev/factories/benchmarks/warpbench)
+
+**Sessions**
+
+- **Tue 11/17:** The Software Factory and self-improving software systems — [Slides](./Resource/Fall2026/week9/1117-software-factory%20en.pptx) · [Notes](./Resource/Fall2026/week9/1117-software-factory%20en.md)
+- **Thu 11/19:** [Guest: Michele Catasta (President @ Replit)](./Resource/Fall2026/week9/1119-michele-catasta%20en.md) — [LinkedIn](https://www.linkedin.com/in/michelecatasta)
+
+The live page at openinspect.dev is titled “Background Agents”; the body does not say “OpenInspect”. LinkedIn returned an authwall (HTTP 999) for the 11/19 profile, so the local note records that and does not invent a bio. There is no slides link for 11/19.
+
+### Week 10: The AI-Native Team + The Future
 
 **Topics**
 
 - MCP portals and centralized, permissioned tool access
 - LLM gateways, model routing, and cost optimization
 - Org-wide adoption patterns
+- Software taste and the enduring role of human judgment
 
 **Sessions**
 
-- **Tue 11/17:** [Guest: Elad Gil (Investor @ Gil Capital)](https://eladgil.com)
-- **Thu 11/19:** [Guest: Amjad Masad (CEO @ Replit)](https://amasad.me)
+- **Tue 12/1:** Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)
+- **Thu 12/3:** Software taste and what's left for humans
 
-### Week 10: The Software Factory + The Future
-
-**Topics**
-
-- Self-running, self-improving software systems
-- Running and securing agents post-deployment
-- Where AI software engineering goes next
-
-**Sessions**
-
-- **Tue 12/1:** Coding agents in big teams (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)
-- **Thu 12/3:** The Software Factory: self-running, self-improving software systems
+No readings, slides, or guest links were on the syllabus for either session on 2026-12-01. Transcript URLs under `/materials/` 404. See [week10/README.md](./Resource/Fall2026/week10/README.md).
 
 ## Grading
 
