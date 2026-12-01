@@ -103,7 +103,7 @@
 **课时（Sessions）**
 
 - **Tue 10/20:** 仓库的 Agent 就绪度（结构、文档与检查项） — [幻灯片](./Resource/Fall2026/week5/1020-仓库Agent就绪度.md) · [PPTX](./Resource/Fall2026/week5/1020-agent-readiness%20en.pptx)
-- **Thu 10/22:** [嘉宾：Eno Reyes（CTO @ Factory）](./Resource/Fall2026/week5/1022-嘉宾Eno-Reyes.md) — [LinkedIn](https://www.linkedin.com/in/enoreyes)
+- **Thu 10/22:** [嘉宾：Eno Reyes（CTO @ Factory）](./Resource/Fall2026/week5/1022-嘉宾Eno-Reyes.md) — [幻灯片](./Resource/Fall2026/week5/1022-嘉宾Eno-Reyes幻灯片.md) · [PDF](./Resource/Fall2026/week5/1022-eno-reyes%20en.pdf) · [LinkedIn](https://www.linkedin.com/in/enoreyes)
 
 ### 第 6 周：Agent 驱动的代码审查
 
@@ -134,8 +134,10 @@
 
 **课时（Sessions）**
 
-- **Tue 11/3:** 不上课（民主日！）
-- **Thu 11/5:** [嘉宾：Isaac Evans（CEO @ Semgrep）](https://www.linkedin.com/in/isaacevans)
+- **Tue 11/3:** 不上课（大学假日）
+- **Thu 11/5:** [嘉宾：Isaac Evans（大纲写作 CEO @ Semgrep）](./Resource/Fall2026/week7/1105-嘉宾Isaac-Evans.md) — [LinkedIn](https://www.linkedin.com/in/isaacevans)
+
+公开 LinkedIn 页的职位被打码，看不到 “CEO”。11/5 没有幻灯片链接。
 
 ### 第 8 周：后台 Agent
 
@@ -145,36 +147,57 @@
 - 管理并行 Agent 集群
 - Issue 到 PR 的流水线与触发器（Slack、Linear、GitHub）
 
+**阅读（Reading）**
+
+- [Spotify：从迁移脚本到 Agent 舰队](./Resource/Fall2026/week8/参考资料/Spotify后台编码Agent-Honk上.md) · [原文](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1)
+- [Stripe：从 Slack 消息到可审查的 PR](./Resource/Fall2026/week8/参考资料/Stripe的Minions.md) · [原文](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)
+- [Ramp：让 Agent 有工具证明自己的工作](./Resource/Fall2026/week8/参考资料/Ramp自建后台Agent.md) · [原文](https://builders.ramp.com/post/why-we-built-our-background-agent)
+- [LangChain：一个开源软件工厂的内部](./Resource/Fall2026/week8/PPT引用外链/LangChain的Robin.md) · [原文](https://github.com/langchain-ai/open-swe)
+
 **课时（Sessions）**
 
-- **Tue 11/10:** 后台 Agent：异步启动任务
-- **Thu 11/12:** [嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）](https://www.linkedin.com/in/rajeshbh)
+- **Tue 11/10:** 后台 Agent：异步启动任务 — [幻灯片](./Resource/Fall2026/week8/1110-后台Agent.md) · [PPTX](./Resource/Fall2026/week8/1110-background-agents%20en.pptx)
+- **Thu 11/12:** [嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia-LinkedIn.md) — [幻灯片](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia.md) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
 
-### 第 9 周：打造 AI 原生团队
+Ramp 的大纲链接现在是 builders.ramp.com。正文与第 5 周已归档的 engineering.ramp.com 文章相同，所以只做交叉链接。open-swe 仓库的 README 现在把项目写成 Robin。
+
+### 第 9 周：软件工厂
+
+**主题（Topics）**
+
+- 软件工厂作为一种运作方式
+- 可自运行、自改进的软件系统
+- 部署之后怎样运行和加固 Agent
+
+**阅读（Reading）**
+
+- [从 Issue 到 Pull Request：一个 Warp 工厂示例](./Resource/Fall2026/week9/参考资料/Warp从Issue到PR.md) · [原文](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/02-sdlc-issue-to-pr)
+- [软件工厂站点](./Resource/Fall2026/week9/参考资料/软件工厂站点.md) · [原文](https://software-factory.dev)
+- [OpenInspect](./Resource/Fall2026/week9/参考资料/OpenInspect.md) · [原文](https://openinspect.dev)
+- [WarpBench：评估编码 Agent](./Resource/Fall2026/week9/参考资料/WarpBench.md) · [原文](https://warp.dev/factories/benchmarks/warpbench)
+
+**课时（Sessions）**
+
+- **Tue 11/17:** 软件工厂与自改进软件系统 — [幻灯片](./Resource/Fall2026/week9/1117-软件工厂.md) · [PPTX](./Resource/Fall2026/week9/1117-software-factory%20en.pptx)
+- **Thu 11/19:** [嘉宾：Michele Catasta（大纲写作 President @ Replit）](./Resource/Fall2026/week9/1119-嘉宾Michele-Catasta.md) — [LinkedIn](https://www.linkedin.com/in/michelecatasta)
+
+openinspect.dev 打开后的标题是 “Background Agents”，正文没有 “OpenInspect” 这几个字。11/19 的 LinkedIn 返回登录墙（HTTP 999），本地说明只记录这件事，不编造简介。这一格没有幻灯片。
+
+### 第 10 周：AI 原生团队与未来
 
 **主题（Topics）**
 
 - MCP 门户与集中、带权限的工具访问
 - LLM 网关、模型路由与成本优化
 - 组织级落地模式
+- 软件品味，以及人的判断仍然在的位置
 
 **课时（Sessions）**
 
-- **Tue 11/17:** [嘉宾：Elad Gil（Investor @ Gil Capital）](https://eladgil.com)
-- **Thu 11/19:** [嘉宾：Amjad Masad（CEO @ Replit）](https://amasad.me)
+- **Tue 12/1:** 建设 AI 原生团队（MCP 门户、LLM 网关、组织模式、成本优化与模型路由）
+- **Thu 12/3:** 软件品味，以及还留给人的是什么
 
-### 第 10 周：Software Factory 与未来
-
-**主题（Topics）**
-
-- 可自运行、自改进的软件系统
-- 部署后运行与加固 Agent
-- AI 软件工程接下来往哪走
-
-**课时（Sessions）**
-
-- **Tue 12/1:** 大团队中的 Coding Agent（MCP 门户、LLM 网关、组织模式、成本优化与模型路由）
-- **Thu 12/3:** Software Factory：可自运行、自改进的软件系统
+2026-12-01 这两节都没有阅读、幻灯片或嘉宾链接。`/materials/` 下的转写路径是 404。见 [week10/README.md](./Resource/Fall2026/week10/README.md)。
 
 ## 评分（Grading）
 

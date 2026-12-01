@@ -2,7 +2,9 @@
 
 > Unofficial English text extraction from the source `.pptx`, one section per slide, in presentation order.
 
-> Source: [`1006-agent-skills en.pptx`](./1006-agent-skills%20en.pptx) · extracted 2026-10-22 · images in `images/1006/`
+> Source: [`1006-agent-skills en.pptx`](./1006-agent-skills%20en.pptx) · extracted 2026-10-22 · re-exported 2026-12-01 · images in `images/1006/`
+>
+> 2026-12-01: a fresh Google Slides export matched every slide’s text except slide 3, which added the line “Best Practices”. The pptx in this folder is that re-export. Other week 1–6 decks were re-exported the same day; their slide text matched the files already in the repo, so those binaries were left in place.
 
 ## Slide 1
 
@@ -28,6 +30,7 @@
 ## Slide 3
 
 - Agent Skills
+- Best Practices
 - themodernsoftware.dev
 
 **Speaker notes:**
