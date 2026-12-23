@@ -157,7 +157,7 @@ The syllabus title “CEO @ Semgrep” is not visible on the public LinkedIn pag
 **Sessions**
 
 - **Tue 11/10:** Background agents: launching tasks asynchronously — [Slides](./Resource/Fall2026/week8/1110-background-agents%20en.pptx) · [Notes](./Resource/Fall2026/week8/1110-background-agents%20en.md)
-- **Thu 11/12:** [Guest: Rajesh Bhatia (Senior Director @ Cloudflare)](./Resource/Fall2026/week8/1112-rajesh-bhatia%20en.md) — [Slides](./Resource/Fall2026/week8/1112-off-the-laptop%20en.md) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
+- **Thu 11/12:** [Guest: Rajesh Bhatia (Senior Director @ Cloudflare)](./Resource/Fall2026/week8/1112-rajesh-bhatia%20en.md) — [Slides](./Resource/Fall2026/week8/1112-off-the-laptop%20en.md) · [PDF](./Resource/Fall2026/week8/1112-off-the-laptop%20en.pdf) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
 
 The Ramp syllabus URL now points at builders.ramp.com. The article body matches the week 5 archive of the engineering.ramp.com post, so it is cross-linked rather than copied again. The open-swe README now titles the project Robin.
 
@@ -192,12 +192,19 @@ The live page at openinspect.dev is titled “Background Agents”; the body doe
 - Org-wide adoption patterns
 - Software taste and the enduring role of human judgment
 
+**Reading**
+
+- [SlopCodeBench: Measuring Code Quality Over Time](./Resource/Fall2026/week10/参考资料/SlopCodeBench%20en.md) · [Original](https://scbench.ai)
+- [Does AI Spending Translate to Faster Shipping?](./Resource/Fall2026/week10/参考资料/AI花费与交付速度%20en.md) · [Original](https://substack.com/home/post/p-221357696)
+- [Steps of AI Adoption](./Resource/Fall2026/week10/参考资料/Steps%20of%20AI%20Adoption%20en.md) · [Original](https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa)
+- [Uber Engineering: Managing AI Coding Costs](./Resource/Fall2026/week10/PPT引用外链/Uber软件工厂成本%20en.md) · [Original](https://x.com/ubereng/status/2093444169037762840)
+
 **Sessions**
 
-- **Tue 12/1:** Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)
-- **Thu 12/3:** Software taste and what's left for humans
+- **Tue 12/1:** Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing) — [Slides](./Resource/Fall2026/week10/1201-ai-native-team%20en.pptx) · [Notes](./Resource/Fall2026/week10/1201-ai-native-team%20en.md)
+- **Thu 12/3:** Software taste and what's left for humans — [Slides](./Resource/Fall2026/week10/1203-software-taste%20en.pptx) · [Notes](./Resource/Fall2026/week10/1203-software-taste%20en.md)
 
-No readings, slides, or guest links were on the syllabus for either session on 2026-12-01. Transcript URLs under `/materials/` 404. See [week10/README.md](./Resource/Fall2026/week10/README.md).
+These readings and slide links were absent on 2026-12-01 and present on the live syllabus on 2026-12-23. The Substack post is paid after the public opening; only that public portion is archived. Transcript URLs under `/materials/` still 404. See [week10/README.md](./Resource/Fall2026/week10/README.md).
 
 ## Grading
 

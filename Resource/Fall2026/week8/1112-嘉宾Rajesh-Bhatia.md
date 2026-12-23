@@ -2,7 +2,7 @@
 
 > **非官方中文翻译**。来源：<https://off-the-laptop.rajesh.workers.dev>
 > [英文抽出文本](./1112-off-the-laptop%20en.md) · [HTML 快照](./1112-off-the-laptop%20en.html)
-> 抓取：2026-12-01。这是 11/12 大纲所链接的公开幻灯片页，不是口播转写。页脚写 PDF 和 Recording 都是 “soon”，页面上没有这两个文件。版权归原作者所有。
+> 抓取：2026-12-01。这是 11/12 大纲所链接的公开幻灯片页，不是口播转写。2026-12-01 的笔记写页脚把 PDF 和 Recording 都标成 “soon”。2026-12-23 复核已归档 HTML：页脚已经链到 `/off-the-laptop-slides.pdf`，只有 Recording 标着 “soon”。PDF 现收在 [1112-嘉宾Rajesh-Bhatia幻灯片PDF.md](./1112-嘉宾Rajesh-Bhatia幻灯片PDF.md)。当天重新下载的 HTML，SHA-256 仍与 2026-12-01 快照一致。版权归原作者所有。
 >
 > 大纲职称为 Senior Director @ Cloudflare。这套幻灯片卡片上写的是 “Senior Director, Productivity Platform · Cloudflare”。LinkedIn 公开页是另一份文件，职位字段被打码，见 [1112-嘉宾Rajesh-Bhatia-LinkedIn.md](./1112-嘉宾Rajesh-Bhatia-LinkedIn.md)。
 >
@@ -109,4 +109,4 @@ Cloudflare OS v1 的后台 Agent 架构。三条进来的路，一个控制面�
 - developers.cloudflare.com/sandbox
 - github.com/cloudflare/cloudflare-os
 
-Rajesh Bhatia · linkedin.com/in/rajeshbh。幻灯片：off-the-laptop.rajesh.workers.dev。实习招聘：cloudflare.com/careers。页脚：PDF · Recording soon · LinkedIn · X。
+Rajesh Bhatia · linkedin.com/in/rajeshbh。幻灯片：off-the-laptop.rajesh.workers.dev。实习招聘：cloudflare.com/careers。页脚：PDF 链到 `/off-the-laptop-slides.pdf` · Recording soon · LinkedIn · X。

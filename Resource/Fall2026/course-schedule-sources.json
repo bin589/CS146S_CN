@@ -1,6 +1,6 @@
 {
-  "retrieved_at": "2026-12-01",
-  "scope": "README.md / Fall 2026 / weeks 1–10, checked against the live themodernsoftware.dev homepage syllabus (Next.js chunk, schedule array for fall2026) on 2026-12-01. Weeks 1–6 originals through 2026-10-29 stay in this list. On 2026-12-01 every week 1–6 Google Slides deck was re-exported. Slide text matched the archived decks except week 3 slide 3, which added the line \"Best Practices\"; that pptx was replaced and its sha256 below is the new export. The other pptx binaries were left in place because Google Slides zip hashes are not stable across exports. Week 1–2 transcripts (9-24, 9-29, 10-1) were re-fetched and matched the sha256 values already recorded. New originals on 2026-12-01: week 5 Eno Reyes PDF (Drive id 1Nbi1QEdiLXFBFAu1lRKkTkd85QRGpWOx; /export/pptx returned HTTP 400), week 7 Isaac Evans LinkedIn HTML, week 8 background-agents pptx plus the Rajesh public deck HTML and LinkedIn HTML, week 9 software-factory pptx, and the Michele Catasta LinkedIn response. The Michele response is an authwall stub (HTTP 999, 1530 bytes), not a profile. Transcript URLs https://themodernsoftware.dev/materials/{10-6,10-8,10-13,10-15,10-20,10-22,10-27,10-29,11-3,11-5,11-10,11-12,11-17,11-19,12-1,12-3}-26-transcript.txt returned HTTP 404, as did zero-padded 11-05 and 12-01 and the -26.txt / -2026-transcript.txt variants. /materials/, /sitemap.xml, and /robots.txt were 404 HTML. No transcript was written for those sessions. Slide notes, article archives, extracted images, and guest readable markdown are local derivatives and are not listed here. The public assignment repo https://github.com/mihail911/modern-software-dev-assignments had week4, week5, and week6 on 2026-12-01 and no week7+ directory. Those trees are under _assignments/ and are not course-site downloads, so they are not listed here.",
+  "retrieved_at": "2026-12-23",
+  "scope": "README.md / Fall 2026 / weeks 1–10, checked against the live themodernsoftware.dev homepage syllabus (Next.js chunk, schedule array for fall2026) on 2026-12-23. Weeks 1–9 titles, topics, readings, session leads, and links matched the 2026-12-01 archive. Week 10 gained four readings and two gated slide links that were absent on 2026-12-01. On 2026-12-23 the week 1–6, week 8, and week 9 Google Slides decks were re-exported; slide text matched the archived decks, so those pptx binaries were left in place because Google Slides zip hashes are not stable across exports. Week 1–2 transcripts (9-24, 9-29, 10-1), the week 5 Eno PDF, the week 8 Rajesh HTML, and the week 9 Michele LinkedIn response were re-fetched and matched the sha256 values already recorded. The Michele response is still an authwall stub (HTTP 999, 1530 bytes), not a profile. New originals on 2026-12-23: week 8 Rajesh PDF (https://off-the-laptop.rajesh.workers.dev/off-the-laptop-slides.pdf; the HTML footer already linked it on 2026-12-01, and the earlier note that called the PDF \"soon\" was wrong; Recording is still marked soon) and the two week 10 pptx exports. Transcript URLs https://themodernsoftware.dev/materials/{10-6,10-8,10-13,10-15,10-20,10-22,10-27,10-29,11-3,11-5,11-10,11-12,11-17,11-19,12-1,12-3}-26-transcript.txt returned HTTP 404, as did zero-padded 11-05 and 12-01 and the -26.txt / -2026-transcript.txt variants. /materials/, /sitemap.xml, /robots.txt, and /syllabus were 404. No transcript was written for those sessions. Slide notes, article archives, extracted images, and guest readable markdown are local derivatives and are not listed here. This list has 39 original files. The public assignment repo https://github.com/mihail911/modern-software-dev-assignments (default branch master, HEAD f4f9d188, last commit 2026-11-23) still has week1–week6 only; the local tree of 256 files matches those blobs. There is no week7+ directory. Those trees are under _assignments/ and are not course-site downloads, so they are not listed here.",
   "path_base": "repository root",
   "files": [
     {
@@ -218,6 +218,24 @@
       "url": "https://www.linkedin.com/in/michelecatasta",
       "bytes": 1530,
       "sha256": "644031a68bde879af85bcc9cb3e6fa1e9a6b0f61d49307581974b5dbc09d3de8"
+    },
+    {
+      "path": "Resource/Fall2026/week8/1112-off-the-laptop en.pdf",
+      "url": "https://off-the-laptop.rajesh.workers.dev/off-the-laptop-slides.pdf",
+      "bytes": 4666155,
+      "sha256": "af6687b3d655e67d819c9953016a1f7bd0d824c00e4891dae62d32297c546026"
+    },
+    {
+      "path": "Resource/Fall2026/week10/1201-ai-native-team en.pptx",
+      "url": "https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/export/pptx",
+      "bytes": 1400156,
+      "sha256": "c68fb084caa6866836f513081176f97e55163db2df696269119f18ccfa576648"
+    },
+    {
+      "path": "Resource/Fall2026/week10/1203-software-taste en.pptx",
+      "url": "https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/export/pptx",
+      "bytes": 497726,
+      "sha256": "a234a570047d240bc33aafa48bc58af298f10fa4607abc98a731d4b0a658caff"
     }
   ]
 }

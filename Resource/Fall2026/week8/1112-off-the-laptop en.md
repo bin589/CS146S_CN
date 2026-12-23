@@ -2,7 +2,7 @@
 
 > Source: https://off-the-laptop.rajesh.workers.dev
 > Retrieved: 2026-12-01. [Original HTML snapshot](1112-off-the-laptop%20en.html).
-> This is the readable text of the public slide page linked from the Fall 2026 syllabus for Thu 11/12. It is **not** a spoken transcript. The page footer says “PDF” and “Recording” are “soon”; those files were not on the page. Copyright belongs to the author.
+> This is the readable text of the public slide page linked from the Fall 2026 syllabus for Thu 11/12. It is **not** a spoken transcript. The 2026-12-01 note said the footer marked both “PDF” and “Recording” as “soon”. Rechecking the archived HTML on 2026-12-23: the footer already linked `/off-the-laptop-slides.pdf`, and only Recording was marked “soon”. The PDF is now archived as [`1112-off-the-laptop en.pdf`](./1112-off-the-laptop%20en.pdf). The live HTML SHA-256 still matches the 2026-12-01 snapshot. Copyright belongs to the author.
 >
 > The syllabus lists the guest as Senior Director @ Cloudflare. That title is also on this deck (slide card: “Senior Director, Productivity Platform · Cloudflare”). The LinkedIn public page is a separate file and redacts the job title.
 
