@@ -1,7 +1,7 @@
 # Week 7 · 安全（Fall 2026）
 
 > 对应课程：**11/3（周二）** 不上课（大学假日）；**11/5（周四）** 嘉宾 Isaac Evans。大纲职称是 CEO @ Semgrep，公开 LinkedIn 页上看不到这个头衔。
-> 抓取时间：2026-12-01。原文版权归各作者／课程方所有。
+> 抓取时间：2026-12-01。2026-12-23 再核：大纲仍只有 LinkedIn，没有幻灯片或阅读列表。原文版权归各作者／课程方所有。
 
 对照表见 [Fall 2026 课程资料索引](../README.md)。
 
@@ -16,5 +16,5 @@
 
 ## 没有收录的内容
 
-- `themodernsoftware.dev/materials/` 下 `11-3-26-transcript.txt`、`11-5-26-transcript.txt`，以及补零和 `-2026-transcript.txt` 变体，2026-12-01 均为 HTTP 404。不编造转写。
+- `themodernsoftware.dev/materials/` 下 `11-3-26-transcript.txt`、`11-5-26-transcript.txt`，以及补零和 `-2026-transcript.txt` 变体，2026-12-01 和 2026-12-23 均为 HTTP 404。不编造转写。
 - LinkedIn 职位字段被打码。大纲里的 “CEO” 没有写回那一栏。2026-11-10 的帖子是他事后写的三点，不是课堂录音。

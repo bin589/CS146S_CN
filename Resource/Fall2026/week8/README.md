@@ -1,7 +1,7 @@
 # Week 8 · 后台 Agent（Fall 2026）
 
 > 对应课程：**11/10（周二）** 后台 Agent：异步启动任务；**11/12（周四）** 嘉宾 Rajesh Bhatia（Senior Director @ Cloudflare）。
-> 抓取时间：2026-12-01。原文版权归各作者／课程方所有。
+> 抓取时间：2026-12-01。2026-12-23 复核：大纲、阅读、11/10 幻灯片文字和公开 HTML 未改；补收了页脚早已链接、上次未下载的 PDF。原文版权归各作者／课程方所有。
 
 幻灯片、嘉宾页及中文译文的对照表见 [Fall 2026 课程资料索引](../README.md)。
 
@@ -26,11 +26,12 @@
 ## 课时
 
 - **11/10** [英文逐页](./1110-background-agents%20en.md) · [中文](./1110-后台Agent.md) · [PPTX](./1110-background-agents%20en.pptx)。16 页。课程事务：第 3 次开源贡献周日截止；嘉宾 Rajesh Bhatia，STLC 111。内容从补全 / 同步 / 后台的效率数字，到自建平台（一周 1,000 多个 PR）、沙箱、Slackbot 架构图、Agent 团队、生成者–验证者。Agent 团队文档不重复，链到第 5 周 [Claude Code Agent Teams](../week5/PPT引用外链/Claude%20Code%20Agent%20Teams%20en.md)。
-- **11/12** 公开幻灯片页 [英文抽出](./1112-off-the-laptop%20en.md) · [中文](./1112-嘉宾Rajesh-Bhatia.md) · [HTML](./1112-off-the-laptop%20en.html)。页脚写 PDF 和录像是 “soon”。LinkedIn 公开页另存：[英文](./1112-rajesh-bhatia%20en.md) · [中文](./1112-嘉宾Rajesh-Bhatia-LinkedIn.md)。职位字段被打码；“Senior Director” 来自大纲和幻灯片卡片，没有回填进 LinkedIn 职位栏。2026-11-27 帖子里的 lnkd.in 短链没有解析成这份 workers.dev 幻灯片，两份分开存。
+- **11/12** 公开幻灯片页 [英文抽出](./1112-off-the-laptop%20en.md) · [中文](./1112-嘉宾Rajesh-Bhatia.md) · [HTML](./1112-off-the-laptop%20en.html)。2026-12-23 补收 PDF：[PDF](./1112-off-the-laptop%20en.pdf) · [英文逐页](./1112-off-the-laptop-pdf%20en.md) · [中文](./1112-嘉宾Rajesh-Bhatia幻灯片PDF.md)。`pypdf` 读出 35 页，页脚编号 1–29。PDF 元数据 CreationDate 是 2026-11-12。页脚只有 Recording 标着 “soon”；2026-12-01 笔记把 PDF 也写成 “soon”，那是写错了。当天重下的 HTML 与已归档快照 SHA-256 相同。LinkedIn 公开页另存：[英文](./1112-rajesh-bhatia%20en.md) · [中文](./1112-嘉宾Rajesh-Bhatia-LinkedIn.md)。职位字段被打码；“Senior Director” 来自大纲和幻灯片卡片，没有回填进 LinkedIn 职位栏。2026-11-27 帖子里的 lnkd.in 短链没有解析成这份 workers.dev 幻灯片，两份分开存。
 
 ## 没有收录的内容
 
-- `11-10-26-transcript.txt`、`11-12-26-transcript.txt` 及补零、`-2026-transcript.txt` 变体，2026-12-01 为 HTTP 404。
+- `11-10-26-transcript.txt`、`11-12-26-transcript.txt` 及补零、`-2026-transcript.txt` 变体，2026-12-01 和 2026-12-23 均为 HTTP 404。
+- 11/12 页脚的 Recording 在 2026-12-23 仍是 “soon”。没有公开录像文件。
 
 ## PPT 引用外链
 

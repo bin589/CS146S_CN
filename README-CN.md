@@ -157,7 +157,7 @@
 **课时（Sessions）**
 
 - **Tue 11/10:** 后台 Agent：异步启动任务 — [幻灯片](./Resource/Fall2026/week8/1110-后台Agent.md) · [PPTX](./Resource/Fall2026/week8/1110-background-agents%20en.pptx)
-- **Thu 11/12:** [嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia-LinkedIn.md) — [幻灯片](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia.md) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
+- **Thu 11/12:** [嘉宾：Rajesh Bhatia（Senior Director @ Cloudflare）](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia-LinkedIn.md) — [幻灯片](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia.md) · [PDF](./Resource/Fall2026/week8/1112-嘉宾Rajesh-Bhatia幻灯片PDF.md) · [LinkedIn](https://www.linkedin.com/in/rajeshbh)
 
 Ramp 的大纲链接现在是 builders.ramp.com。正文与第 5 周已归档的 engineering.ramp.com 文章相同，所以只做交叉链接。open-swe 仓库的 README 现在把项目写成 Robin。
 
@@ -192,12 +192,19 @@ openinspect.dev 打开后的标题是 “Background Agents”，正文没有 “
 - 组织级落地模式
 - 软件品味，以及人的判断仍然在的位置
 
+**阅读（Reading）**
+
+- [SlopCodeBench：测量代码质量如何随时间变化](./Resource/Fall2026/week10/参考资料/SlopCodeBench.md) · [原文](https://scbench.ai)
+- [AI 花费是否换成了更快交付？](./Resource/Fall2026/week10/参考资料/AI花费与交付速度.md) · [原文](https://substack.com/home/post/p-221357696)
+- [AI 采用的步骤](./Resource/Fall2026/week10/参考资料/AI采用的步骤.md) · [原文](https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa)
+- [Uber Engineering：管理 AI 编码成本](./Resource/Fall2026/week10/PPT引用外链/Uber软件工厂成本.md) · [原文](https://x.com/ubereng/status/2093444169037762840)
+
 **课时（Sessions）**
 
-- **Tue 12/1:** 建设 AI 原生团队（MCP 门户、LLM 网关、组织模式、成本优化与模型路由）
-- **Thu 12/3:** 软件品味，以及还留给人的是什么
+- **Tue 12/1:** 建设 AI 原生团队（MCP 门户、LLM 网关、组织模式、成本优化与模型路由） — [幻灯片](./Resource/Fall2026/week10/1201-AI原生团队.md) · [PPTX](./Resource/Fall2026/week10/1201-ai-native-team%20en.pptx)
+- **Thu 12/3:** 软件品味，以及还留给人的是什么 — [幻灯片](./Resource/Fall2026/week10/1203-软件品味与工程的未来.md) · [PPTX](./Resource/Fall2026/week10/1203-software-taste%20en.pptx)
 
-2026-12-01 这两节都没有阅读、幻灯片或嘉宾链接。`/materials/` 下的转写路径是 404。见 [week10/README.md](./Resource/Fall2026/week10/README.md)。
+这些阅读和幻灯片链接在 2026-12-01 还不在大纲上，2026-12-23 的公开大纲已经挂上。Substack 文章在公开开头之后是付费墙，只归档了公开部分。`/materials/` 下的转写路径仍是 404。见 [week10/README.md](./Resource/Fall2026/week10/README.md)。
 
 ## 评分（Grading）
 
